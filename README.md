@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # cnp-validator
 
 Validates Romanian CNP values with `isCnpValid()`.
