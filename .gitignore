@@ -1,0 +1,17 @@
+# Composer
+/vendor/
+/composer.phar
+/composer.lock
+
+# PHPUnit
+/phpunit.xml
+/phpunit.xml.dist
+
+# OS files
+.DS_Store
+
+# IDEs and editors
+/.idea/
+/.vscode/
+*.swp
+*~
